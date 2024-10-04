@@ -45,7 +45,7 @@
 </head>
 <body>
     <header>
-        <h1>Willkommen auf meiner Webseite!</h1>
+        <h1>Willkommen !</h1>
     </header>
     <nav>
         <a href="#about">Über mich</a>
@@ -63,7 +63,7 @@
         </section>
         <section id="contact">
             <h2>Kontakt</h2>
-            <p>Du kannst mich per E-Mail unter <a href="mailto:meineemail@beispiel.com">meineemail@beispiel.com</a> erreichen.</p>
+            <p>Du kannst mich per E-Mail unter <a href="nicolaikokotowa@gmail.com">meineemail@beispiel.com</a> erreichen.</p>
         </section>
     </main>
     <footer>
